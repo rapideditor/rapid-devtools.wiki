@@ -1,8 +1,6 @@
-# Troubleshooting
+# Common Issues
 
-## Common Issues
-
-### Extension not loading
+## Extension not loading
 
 - Make sure you’ve enabled "Developer mode" in `chrome://extensions/`.
 
