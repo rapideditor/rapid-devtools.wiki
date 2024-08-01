@@ -23,7 +23,7 @@ Chrome DevTools extensions consist of several key components:
 
 [![image](https://github.com/user-attachments/assets/d16feda6-72b1-4e55-94a2-944e4f91e017)](https://developer.chrome.com/docs/extensions/how-to/devtools/extend-devtools)
 
-## Structure
+## Structure of Rapid DevTools
 ### Injected Script
 A script is injected into the inspected page from the panel. This script persists in the inspected page and sends a message back to the devtools whenever a change in Rapid's history state is made.
 
