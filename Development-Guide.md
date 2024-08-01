@@ -1,6 +1,4 @@
-# Development Guide
-
-## Setting Up
+# Setting Up
 1. Install dependencies:
     ```bash
     npm install react react-dom #react
@@ -8,8 +6,7 @@
     npm install -D babel-loader @babel/core @babel/preset-env webpack #to load JSX files
     npm install -D css-loader file-loader style-loader #to load styling and images
     ```
-
-## Making Changes
+# Making Changes
 
 1. Make your changes in the code.
 2. Build and compile extension:
