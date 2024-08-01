@@ -23,7 +23,7 @@ Chrome DevTools extensions consist of several key components:
 
 [![image](https://github.com/user-attachments/assets/d16feda6-72b1-4e55-94a2-944e4f91e017)](https://developer.chrome.com/docs/extensions/how-to/devtools/extend-devtools)
 
-# Structure
-## Injected Script
+## Structure
+### Injected Script
 https://github.com/user-attachments/assets/ec5fb2f6-f5a6-4301-bcd7-28368f4bd473
 
