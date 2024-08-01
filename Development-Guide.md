@@ -20,3 +20,10 @@ Chrome DevTools extensions consist of several key components:
 - **DevTools Page:** HTML and JavaScript files that create the custom DevTools panel.
 - **Content Scripts:** Scripts that run in the context of the web page being inspected.
 - **Background Scripts:** Handle events and manage the extension's background logic.
+
+[![image](https://github.com/user-attachments/assets/d16feda6-72b1-4e55-94a2-944e4f91e017)](https://developer.chrome.com/docs/extensions/how-to/devtools/extend-devtools)
+
+# Structure
+## Injected Script
+https://github.com/user-attachments/assets/ec5fb2f6-f5a6-4301-bcd7-28368f4bd473
+
