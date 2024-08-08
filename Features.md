@@ -55,7 +55,7 @@ d.modified()
 d.created()
 []
 ```
-# With DevTools
+## With DevTools
 Using the DevTools, changes between each state can instead be viewed instantly in a panel without having to manually inspect Rapid's context.
 ![image](https://github.com/user-attachments/assets/9c8ade76-950a-4bc5-8f27-9eeb78015589)
 
