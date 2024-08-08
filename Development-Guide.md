@@ -23,9 +23,11 @@ Chrome DevTools extensions consist of several key components:
 
 [![image](https://github.com/user-attachments/assets/d16feda6-72b1-4e55-94a2-944e4f91e017)](https://developer.chrome.com/docs/extensions/how-to/devtools/extend-devtools)
 
-## Structure of Rapid DevTools
-### Injected Script
-A script is injected into the inspected page from the panel. This script persists in the inspected page and sends a message back to the devtools whenever a change in Rapid's history state is made.
+# Structure of Rapid DevTools
 
 https://github.com/user-attachments/assets/ec5fb2f6-f5a6-4301-bcd7-28368f4bd473
+1. A script is injected into the inspected page from the panel.
+2. The injected script will send a message upon first opening the locally deployed version of Rapid and whenever it observes a change in Rapid’s Edit System. 
+3. The extension’s content script has access to the DOM and DOM events, but its window does not point to the inspected page’s window object. It listens for messages from the inspected page. 
+4. The content script passes this message to the service worker, which communicates with the content script and devtools.
 
