@@ -13,10 +13,11 @@ EditSystem {_events: Events, _eventsCount: 5, context: Context, id: 'editor', d
 
 ### Entities
 Entities in history are represented by certain identifiers.
-Entities starting with `w` are ways, which can represent either lines or areas.
-Entities starting with `n` are nodes, which represent points within an area.
+* Entities starting with `w` are ways, which can represent either lines or areas.
+* Entities starting with `n` are nodes, which represent points within an area.
 
 Entities with identifiers excluding a dash (`-`) are entities originally retrieved from OpenStreetMap.
+
 Entities with identifiers including a dash (`-`) are entities created in Rapid.
 
 Inspecting these entities, requires us to look deeper into the history object. Below is an example of inspecting changes in an area.
