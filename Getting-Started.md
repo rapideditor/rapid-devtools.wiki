@@ -1,8 +1,8 @@
 # Installation
 
-1. Clone the repository:
+1. Fork the repository, then clone it:
     ```bash
-    git clone https://github.com/cubeydice/rapid-devtools.git
+    git clone https://github.com/rapideditor/rapid-devtools.git
     ```
 2. Navigate to the cloned directory:
     ```bash
